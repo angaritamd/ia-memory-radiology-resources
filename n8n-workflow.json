@@ -254,7 +254,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://ia-memory-angaritarad.created.app/api/update-session",
+        "url": "https://YOUR_APP_DOMAIN/api/update-session",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpBasicAuth",
         "sendBody": true,
@@ -313,15 +313,15 @@
         "operation": "get",
         "owner": {
           "__rl": true,
-          "value": "angaritamd",
+          "value": "YOUR_GITHUB_OWNER",
           "mode": "name"
         },
         "repository": {
           "__rl": true,
-          "value": "obsidian-vault-miguel",
+          "value": "YOUR_VAULT_REPO",
           "mode": "list",
-          "cachedResultName": "obsidian-vault-miguel",
-          "cachedResultUrl": "https://github.com/angaritamd/obsidian-vault-miguel"
+          "cachedResultName": "YOUR_VAULT_REPO",
+          "cachedResultUrl": "https://github.com/YOUR_GITHUB_OWNER/YOUR_VAULT_REPO"
         },
         "filePath": "={{ $('Webhook').first().json.body.project.replace(/^\\//, '') }}/MEMORY.md",
         "asBinaryProperty": false,
@@ -360,7 +360,7 @@
     {
       "parameters": {
         "method": "PUT",
-        "url": "=https://api.github.com/repos/angaritamd/obsidian-vault-miguel/contents/{{ $('Webhook').first().json.body.project.replace(/^\\//, '') }}/MEMORY.md",
+        "url": "=https://api.github.com/repos/YOUR_GITHUB_OWNER/YOUR_VAULT_REPO/contents/{{ $('Webhook').first().json.body.project.replace(/^\\//, '') }}/MEMORY.md",
         "authentication": "predefinedCredentialType",
         "nodeCredentialType": "githubApi",
         "sendBody": true,

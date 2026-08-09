@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "buildCommand": "bun run build && sh bundle-server.sh",
+  "installCommand": "bun install",
+  "framework": null,
+  "outputDirectory": "build/client",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "build/server-bundle/**,node_modules/argon2/**,node_modules/ws/**",
+      "maxDuration": 30
+    }
+  }
+}
