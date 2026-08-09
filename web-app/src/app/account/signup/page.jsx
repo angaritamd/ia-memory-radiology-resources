@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Brain } from "lucide-react";
 import useAuth from "@/utils/useAuth";
 
-const ALLOWED_EMAIL = "angaritarad@gmail.com";
+const ALLOWED_EMAIL = "angaritamd@gmail.com";
 
 export default function SignupPage() {
   const [email, setEmail] = useState("");
